@@ -20,8 +20,9 @@ Welcome to my portfolio! My name is Owen EXIGA. I'm fervent about computer scien
 ## About Me
 
 - 🏡 Based in Limoges and Poitiers, France
-- 👨‍🎓 I’m currently studying BUT Informatique in Limoges
-- 🌱 I'm 17 year old
+- 👨‍🎓 2024-2025 BUT Informatique
+- I’m currently studying BTS SIO in Limoges
+- 🌱 I'm 18 year old
 
 
 
