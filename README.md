@@ -44,11 +44,4 @@ Welcome to my portfolio! My name is Owen EXIGA. I'm fervent about computer scien
 
 ## Contacts
 
-[![My Skills](https://skillicons.dev/icons?i=gmail)](https://skillicons.dev) Student Email : **owen.exiga@etu.unilim.fr** or Personal Email : **exigaowen@gmail.com**
-
-[![My Skills](https://skillicons.dev/icons?i=instagram)](https://skillicons.dev) Instagram : [owen_exiga](https://www.instagram.com/owen_exiga/)
-
-
-## Link Site
-
-https://xinga10.github.io/Xinga10/
+[![My Skills](https://skillicons.dev/icons?i=gmail)](https://skillicons.dev)Personal Email : **exigaowen@gmail.com**
